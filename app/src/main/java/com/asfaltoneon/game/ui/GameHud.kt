@@ -656,7 +656,7 @@ private fun ClueBoardDialog(renderer: GameRenderer) {
             ) {
                 Text("Volume", color = Color.White)
                 Slider(
-                    value = hud.masterVolume,
+                    value = renderer.audio.masterVolume,
                     onValueChange = { v -> renderer.audio.masterVolume = v },
                     valueRange = 0f..1f,
                     modifier = Modifier.width(200.dp)
